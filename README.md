@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/JumanaBaharul/portfolio"><b>▷ THE DIVE LOG</b></a>
+  <a href="https://jumanabaharul.netlify.app"><b>▷ LIVE PORTFOLIO</b></a>
   · <a href="https://linkedin.com/in/jumana-baharul/">LinkedIn</a>
   · <a href="https://leetcode.com/u/Jumana_Baharul/">LeetCode</a>
   · <a href="mailto:jumanabaharul@gmail.com">jumanabaharul@gmail.com</a>
@@ -18,13 +18,13 @@
 <br/>
 
 <p align="center">
-  <a href="https://github.com/JumanaBaharul/portfolio">
+  <a href="https://jumanabaharul.netlify.app">
     <img src="./assets/descent.gif" alt="The Dive Log — a playable deep-sea descent: sunlit surface to the hadal zone, jellies and an anglerfish on the way down" width="720"/>
   </a>
 </p>
 
 <p align="center">
-  <sub>▲ <b>My portfolio is a playable dive.</b> Scroll = depth: sunlit surface → twilight → midnight → abyss → hadal.<br/>
+  <sub>▲ <a href="https://jumanabaharul.netlify.app"><b>Click to explore my interactive portfolio</b></a> · Scroll = depth: sunlit surface → twilight → midnight → abyss → hadal.<br/>
   Every sprite drawn in code · glowing fauna · zone title cards · a dive-computer HUD · synthesized chiptune. <a href="https://github.com/JumanaBaharul/portfolio">Zero game assets.</a></sub>
 </p>
 
