@@ -46,8 +46,6 @@
 
 ## Collaborative work
 
-These repositories are hosted by [deepuzz11](https://github.com/deepuzz11).
-
 - [InjuryLens](https://github.com/deepuzz11/InjuryLens) — A movement-analysis prototype that uses pose landmarks to examine exercise videos.
 - [CredCheck](https://github.com/deepuzz11/CredCheck) — A website assessment tool that separates scoring rules from generated explanations.
 
